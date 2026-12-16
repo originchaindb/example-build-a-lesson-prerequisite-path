@@ -1,0 +1,14 @@
+[
+  [
+    {
+      "id": "Solo",
+      "parent": "Chords"
+    }
+  ],
+  [
+    {
+      "a.parent": "Chords",
+      "b.parent": "Notes"
+    }
+  ]
+]

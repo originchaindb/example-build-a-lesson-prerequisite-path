@@ -1,0 +1,18 @@
+[
+  {
+    "id": "Solo",
+    "parent": "Chords"
+  },
+  {
+    "id": "Chords",
+    "parent": "Notes"
+  },
+  {
+    "id": "Notes",
+    "parent": null
+  },
+  {
+    "id": "Duet",
+    "parent": "Chords"
+  }
+]
