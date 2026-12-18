@@ -1,6 +1,6 @@
 # Build a lesson prerequisite path
 
-**Music education** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3410) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#build-a-lesson-prerequisite-path)
+**Music education** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3410)
 
 **Where should a new guitarist start?** A student wants to play a solo. A prerequisite graph helps a teacher turn a big goal into a small first lesson.
 
